@@ -1,0 +1,82 @@
+.container{
+    background-color: #fff;
+    padding: 30px;
+    margin: 50px auto;
+    width: 600px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+    & h1 {
+        font-size: 20px;
+        text-align: center;
+        color: black;
+    }
+
+    & form {
+        margin-top: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+
+        & input{
+            height: 40px;
+            padding: 0 20px;
+            font-size: 20px;
+            border: 1px solid #ccc;
+            min-width: 80%;
+        }
+
+        & button{
+            border: none;
+            padding: 10px;
+            height: 40px;
+            width: 40px;
+            background-color: #f04c64;
+
+            &:hover{
+                background-color: #c03f53;
+            }
+        }
+    }
+
+    & ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        & li {
+            background-color: #646cff;
+            list-style:none;
+            font-weight: 600;
+            padding: 10px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+
+            &:hover {
+                background-color: #454bb3;
+                transition: all 600ms;
+            }
+            
+            & .btn {
+                gap: 10px;
+                display: flex;
+                color: black;
+
+                & span {
+                    cursor: pointer;
+
+                    &:hover{
+                       color: #24286e; 
+                    }
+                }
+            }
+        }
+    }
+
+    
+}
+
